@@ -8,7 +8,7 @@ name = "snippet_db" # lib name == package name
 crate-type = ["cdylib"]
 
 [dependencies]
-diesel = { version = "2.2.0", features = ["sqlite", "returning_clauses_for_sqlite_3_35"] }
+diesel = { version = "2.3.8", features = ["sqlite", "returning_clauses_for_sqlite_3_35"] }
 pyo3 = { version = "0.24.1", features = ["extension-module"] }
 libsqlite3-sys = { version = "0.30", features = ["bundled"] }
 serde = { version = "1", features = ["derive"] }
